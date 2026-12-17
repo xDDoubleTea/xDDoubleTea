@@ -6,10 +6,10 @@ Pinned Blog Post:
 <summary><b>Latest blog posts</b></summary>
 
 <!-- BLOG-POST-LIST:START -->
+- [為何不定積分要加C](https://blog.hoshiyomi-dev.work/post/why-add-c-to-indefinite-integrals/)
 - [如何在你的電腦上架設Minecraft伺服器](https://blog.hoshiyomi-dev.work/post/how-to-minecraft-server/)
 - [所以0.9循環到底是不是1](https://blog.hoshiyomi-dev.work/post/what-is-point999/)
 - [拓樸是什麼？（1）](https://blog.hoshiyomi-dev.work/post/what-is-topology/)
-- [所以費波那契數列到底藏了多少數學？（1）](https://blog.hoshiyomi-dev.work/post/fib-seq-la/)
 <!-- BLOG-POST-LIST:END -->
 
 
