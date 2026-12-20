@@ -6,10 +6,10 @@ Pinned Blog Post:
 <summary><b>Latest blog posts</b></summary>
 
 <!-- BLOG-POST-LIST:START -->
-- [為何不定積分要加C](https://blog.hoshiyomi-dev.work/post/why-add-c-to-indefinite-integrals/)
-- [如何在你的電腦上架設Minecraft伺服器](https://blog.hoshiyomi-dev.work/post/how-to-minecraft-server/)
-- [所以0.9循環到底是不是1](https://blog.hoshiyomi-dev.work/post/what-is-point999/)
-- [拓樸是什麼？（1）](https://blog.hoshiyomi-dev.work/post/what-is-topology/)
+- [如何 Linux &lpar;0&rpar;](https://blog.hoshiyomi-dev.work/post/linux-commands-guide-1/)
+- [為何不定積分要加 C](https://blog.hoshiyomi-dev.work/post/why-add-c-to-indefinite-integrals/)
+- [如何在你的電腦上架設 Minecraft 伺服器](https://blog.hoshiyomi-dev.work/post/how-to-minecraft-server/)
+- [所以 0.9 循環到底是不是 1](https://blog.hoshiyomi-dev.work/post/what-is-point999/)
 <!-- BLOG-POST-LIST:END -->
 
 
