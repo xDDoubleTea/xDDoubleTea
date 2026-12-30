@@ -6,10 +6,10 @@ Pinned Blog Post:
 <summary><b>Latest blog posts</b></summary>
 
 <!-- BLOG-POST-LIST:START -->
+- [如何在 Neovim 中寫 LaTeX](https://blog.hoshiyomi-dev.work/post/neovim-for-latex/)
 - [如何 Linux &lpar;0&rpar;](https://blog.hoshiyomi-dev.work/post/linux-commands-guide-1/)
 - [為何不定積分要加 C](https://blog.hoshiyomi-dev.work/post/why-add-c-to-indefinite-integrals/)
 - [如何在你的電腦上架設 Minecraft 伺服器](https://blog.hoshiyomi-dev.work/post/how-to-minecraft-server/)
-- [所以 0.9 循環到底是不是 1](https://blog.hoshiyomi-dev.work/post/what-is-point999/)
 <!-- BLOG-POST-LIST:END -->
 
 
