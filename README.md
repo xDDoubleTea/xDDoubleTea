@@ -6,10 +6,10 @@ Pinned Blog Post:
 <summary><b>Latest blog posts</b></summary>
 
 <!-- BLOG-POST-LIST:START -->
+- [舊顯卡就不值得拿來跑本地 AI 了嗎](https://blog.hoshiyomi-dev.work/post/make-your-old-gpu-worth/)
 - [如何在 Neovim 中寫 LaTeX](https://blog.hoshiyomi-dev.work/post/neovim-for-latex/)
 - [如何 Linux &lpar;0&rpar;](https://blog.hoshiyomi-dev.work/post/linux-commands-guide-1/)
 - [為何不定積分要加 C](https://blog.hoshiyomi-dev.work/post/why-add-c-to-indefinite-integrals/)
-- [如何在你的電腦上架設 Minecraft 伺服器](https://blog.hoshiyomi-dev.work/post/how-to-minecraft-server/)
 <!-- BLOG-POST-LIST:END -->
 
 
